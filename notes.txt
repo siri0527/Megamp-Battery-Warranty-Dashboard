@@ -1,0 +1,71 @@
+
+MEGAMP – BATTERY WARRANTY CLAIMS DASHBOARD
+
+1. PROJECT DESCRIPTION
+
+The Battery Warranty Claims Dashboard is a simple web-based application designed to manage and track battery warranty claims.
+
+It allows users to view claims, search records, filter claims by status and update the progress of warranty claims.
+
+2. TECHNOLOGIES USED
+
+- HTML – To create the dashboard structure.
+- CSS – To design and style the dashboard.
+- JavaScript – To implement functionality and interactions.
+- MongoDB Atlas – Proposed database for future backend integration.
+- Node.js and Express.js – Proposed backend technologies.
+
+3. FEATURES IMPLEMENTED
+
+- Dashboard displaying 15 sample warranty claims.
+- Summary cards showing total claims and status-wise counts.
+- Search claims using claim number or serial number.
+- Filter claims based on their status.
+- Update claim status using action buttons.
+- Automatic summary count updates.
+- Responsive dashboard design.
+
+4. HOW TO RUN THE PROJECT
+
+1. Extract the project folder.
+2. Open the project folder.
+3. Locate index.html.
+4. Double-click index.html to open it in a web browser.
+5. Use the search, filter and action buttons to interact with the dashboard.
+
+No backend installation is required to run the current frontend version.
+
+5. DATABASE AND BACKEND PROPOSAL
+
+MongoDB Atlas is proposed for storing warranty claim information.
+
+Node.js and Express.js are proposed for developing REST APIs.
+
+The planned database collections are:
+- Claims
+- Batteries
+- Users
+- ClaimHistory
+
+The proposed system will support role-based access for claims staff, inspectors, managers and administrators.
+
+6. CURRENT LIMITATIONS
+
+- The dashboard currently uses sample data stored in JavaScript.
+- Data is not permanently stored.
+- There is no actual login or authentication system.
+- MongoDB and backend API integration are proposed but not implemented.
+
+7. FUTURE ENHANCEMENTS
+
+- Integrate MongoDB Atlas with the application.
+- Develop backend APIs using Node.js and Express.js.
+- Implement user authentication and role-based access.
+- Store and retrieve real warranty claim records.
+- Add claim assignment and notification features.
+
+8. DEVELOPMENT NOTES
+
+ChatGPT was used as an assistance tool during development for understanding requirements, generating code and troubleshooting.
+
+The project was tested locally using a web browser.
